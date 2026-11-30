@@ -53,9 +53,14 @@
   ],
   "kakao": [
     {
-      "title": "이번 생은 가주가 되겠습니다",
-      "url": "https://page.kakao.com/content/56566288",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SOvFC/dJMcaaUVxKE/TFaVuMuu4rut6IJw9C7UxK&filename=th3"
+      "title": "아기 다람쥐가 다 잘해요",
+      "url": "https://page.kakao.com/content/59976402",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=b17Bmt/dJMcahtaLKp/z02uVEnQ8J7aiwe6a8qsb1&filename=th3"
+    },
+    {
+      "title": "템빨",
+      "url": "https://page.kakao.com/content/54727849",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bC9DPM/dJMcafMW4I4/kR0B2HMpIR4MYeGbBTtEAk&filename=th3"
     },
     {
       "title": "악역 소녀는 사랑받기가 부끄러워요",
@@ -63,19 +68,14 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=kFS3s/dJMcabT3eaa/d8NwNkMQBOlTGK2yQA3IK0&filename=th3"
     },
     {
-      "title": "아기 다람쥐가 다 잘해요",
-      "url": "https://page.kakao.com/content/59976402",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=b17Bmt/dJMcahtaLKp/z02uVEnQ8J7aiwe6a8qsb1&filename=th3"
+      "title": "이번 생은 가주가 되겠습니다",
+      "url": "https://page.kakao.com/content/56566288",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SOvFC/dJMcaaUVxKE/TFaVuMuu4rut6IJw9C7UxK&filename=th3"
     },
     {
       "title": "로그인 무림",
       "url": "https://page.kakao.com/content/54872059",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bPdObq/dJMcad4876c/g2x6ruodJZkFHJsMkxh7pk&filename=th3"
-    },
-    {
-      "title": "템빨",
-      "url": "https://page.kakao.com/content/54727849",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bC9DPM/dJMcafMW4I4/kR0B2HMpIR4MYeGbBTtEAk&filename=th3"
     },
     {
       "title": "흑막 범고래 아기님",
@@ -93,9 +93,9 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=cnImpG/dJMcacxTNrZ/eO952UwZx1DHN7wAK7jKj0&filename=th3"
     },
     {
-      "title": "황제와 비밀 연애 중인데 나는 그걸 몰라",
-      "url": "https://page.kakao.com/content/69283472",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=hjs9m/dJMcah7Lcpd/zDp1VDyuvK0Cm5BHqmnrrK&filename=th3"
+      "title": "아빠가 힘을 숨김",
+      "url": "https://page.kakao.com/content/65504205",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=QMhpo/dJMcaggxYNQ/4OktYcC2CmVrm2KEXei3s0&filename=th3"
     },
     {
       "title": "은해상단 막내아들",
@@ -155,32 +155,17 @@
       "cover": "https://img.ridicdn.net/cover/6039000056/xxlarge"
     }
   ],
-  "updated_at": "2026-11-30T08:50:45+09:00",
+  "updated_at": "2026-11-30T16:18:56+09:00",
   "lezhin": [
+    {
+      "title": "타의적 로맨스",
+      "url": "https://www.lezhin.com/ko/comic/involuntary_romance",
+      "cover": "https://ccdn.lezhin.com/v2/comics/5908808241709056/images/tall.jpg"
+    },
     {
       "title": "오류탐구영역",
       "url": "https://www.lezhin.com/ko/comic/error_zone",
       "cover": "https://ccdn.lezhin.com/v2/comics/7011737621132804/images/tall.jpg"
-    },
-    {
-      "title": "남고 소년",
-      "url": "https://www.lezhin.com/ko/comic/highschoolboy",
-      "cover": "https://ccdn.lezhin.com/v2/comics/5082862571421696/images/tall.jpg"
-    },
-    {
-      "title": "나우이",
-      "url": "https://www.lezhin.com/ko/comic/naui",
-      "cover": "https://ccdn.lezhin.com/v2/comics/4974692363730944/images/tall.jpg"
-    },
-    {
-      "title": "새디스틱 뷰티:외전B [개정판]",
-      "url": "https://www.lezhin.com/ko/comic/sadi_bt_b",
-      "cover": "https://ccdn.lezhin.com/v2/comics/4777537292140544/images/tall.jpg"
-    },
-    {
-      "title": "아버지의 집밥",
-      "url": "https://www.lezhin.com/ko/comic/cooksilver",
-      "cover": "https://ccdn.lezhin.com/v2/comics/6049192073035776/images/tall.jpg"
     },
     {
       "title": "게임은 살인이다",
@@ -188,9 +173,9 @@
       "cover": "https://ccdn.lezhin.com/v2/comics/4948172147064832/images/tall.jpg"
     },
     {
-      "title": "LOVE WINS",
-      "url": "https://www.lezhin.com/ko/comic/lovewins",
-      "cover": "https://ccdn.lezhin.com/v2/comics/4527189402124288/images/tall.jpg"
+      "title": "금요정의 금요극장",
+      "url": "https://www.lezhin.com/ko/comic/goldpixinema",
+      "cover": "https://ccdn.lezhin.com/v2/comics/5376382661361664/images/tall.jpg"
     },
     {
       "title": "클라우드",
@@ -198,14 +183,29 @@
       "cover": "https://ccdn.lezhin.com/v2/comics/5183802990723072/images/tall.jpg"
     },
     {
-      "title": "징벌 소녀",
-      "url": "https://www.lezhin.com/ko/comic/miss_guillotine",
-      "cover": "https://ccdn.lezhin.com/v2/comics/318/images/tall.jpg"
+      "title": "브리아노의 연구소",
+      "url": "https://www.lezhin.com/ko/comic/brianoslab",
+      "cover": "https://ccdn.lezhin.com/v2/comics/5794272204095488/images/tall.jpg"
     },
     {
-      "title": "천지해",
-      "url": "https://www.lezhin.com/ko/comic/cheonjihae",
-      "cover": "https://ccdn.lezhin.com/v2/comics/59/images/tall.jpg"
+      "title": "까마귀 기사",
+      "url": "https://www.lezhin.com/ko/comic/crowknight",
+      "cover": "https://ccdn.lezhin.com/v2/comics/5132794414170112/images/tall.jpg"
+    },
+    {
+      "title": "백억년을 자는 남자",
+      "url": "https://www.lezhin.com/ko/comic/sleepingman",
+      "cover": "https://ccdn.lezhin.com/v2/comics/5551016703033344/images/tall.jpg"
+    },
+    {
+      "title": "남고 소년",
+      "url": "https://www.lezhin.com/ko/comic/highschoolboy",
+      "cover": "https://ccdn.lezhin.com/v2/comics/5082862571421696/images/tall.jpg"
+    },
+    {
+      "title": "미성년",
+      "url": "https://www.lezhin.com/ko/comic/immature",
+      "cover": "https://ccdn.lezhin.com/v2/comics/4509144894210048/images/tall.jpg"
     }
   ]
 }
