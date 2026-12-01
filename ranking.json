@@ -53,14 +53,14 @@
   ],
   "kakao": [
     {
-      "title": "최강 패밀리가 왔다!",
-      "url": "https://page.kakao.com/content/71466395",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=crWm1Q/dJMcafhN90i/FJrw05nvK7RLmXsKxxb9K1&filename=th3"
-    },
-    {
       "title": "천마가 탑을 박살 냄",
       "url": "https://page.kakao.com/content/71481606",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=l4hIj/dJMcabGkFmW/at7hEiLd5jKCheuhR6f0q0&filename=th3"
+    },
+    {
+      "title": "최강 패밀리가 왔다!",
+      "url": "https://page.kakao.com/content/71466395",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=crWm1Q/dJMcafhN90i/FJrw05nvK7RLmXsKxxb9K1&filename=th3"
     },
     {
       "title": "아기 다람쥐가 다 잘해요",
@@ -68,24 +68,14 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=b17Bmt/dJMcahtaLKp/z02uVEnQ8J7aiwe6a8qsb1&filename=th3"
     },
     {
-      "title": "악역 소녀는 사랑받기가 부끄러워요",
-      "url": "https://page.kakao.com/content/61192421",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=kFS3s/dJMcabT3eaa/d8NwNkMQBOlTGK2yQA3IK0&filename=th3"
-    },
-    {
-      "title": "결혼 장사2 ~잊히지 않을 노래~",
-      "url": "https://page.kakao.com/content/67242927",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SEVza/dJMcahzOgse/8YpW3TgwmSGktGYdXAHCck&filename=th3"
-    },
-    {
-      "title": "S급 헌터는 악역 공녀가 되기 싫습니다",
-      "url": "https://page.kakao.com/content/63555003",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ydMSU/hAL2a0RLbU/5XM0h1uG83wyRny9Vdu5Zk&filename=th3"
-    },
-    {
       "title": "템빨",
       "url": "https://page.kakao.com/content/54727849",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bC9DPM/dJMcafMW4I4/kR0B2HMpIR4MYeGbBTtEAk&filename=th3"
+    },
+    {
+      "title": "악역 소녀는 사랑받기가 부끄러워요",
+      "url": "https://page.kakao.com/content/61192421",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=kFS3s/dJMcabT3eaa/d8NwNkMQBOlTGK2yQA3IK0&filename=th3"
     },
     {
       "title": "로그인 무림",
@@ -93,9 +83,19 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bPdObq/dJMcad4876c/g2x6ruodJZkFHJsMkxh7pk&filename=th3"
     },
     {
-      "title": "너에게 빼앗을 왕관",
-      "url": "https://page.kakao.com/content/68369749",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=cciPHk/dJMcadDVPsd/etR6gGwiklTkIr8X0ZvMLK&filename=th3"
+      "title": "데뷔 못 하면 죽는 병 걸림",
+      "url": "https://page.kakao.com/content/59782511",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=j8EWZ/dJMcaiQIXFR/Q1U8X13TsNHAbvBkljGQek&filename=th3"
+    },
+    {
+      "title": "SSS급 죽어야 사는 헌터",
+      "url": "https://page.kakao.com/content/56243215",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bS0P1I/dJMcabyZrWS/58kmPpAC44UGteY3uFmFH0&filename=th3"
+    },
+    {
+      "title": "아빠가 힘을 숨김",
+      "url": "https://page.kakao.com/content/65504205",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=QMhpo/dJMcaggxYNQ/4OktYcC2CmVrm2KEXei3s0&filename=th3"
     },
     {
       "title": "이번 생은 가주가 되겠습니다",
@@ -120,14 +120,14 @@
       "cover": "https://img.ridicdn.net/cover/5536000116/xxlarge"
     },
     {
-      "title": "국경의 아샤",
-      "url": "https://ridibooks.com/books/4158001267",
-      "cover": "https://img.ridicdn.net/cover/4158001330/xxlarge"
-    },
-    {
       "title": "빙의했더니 괴담이 돼 버렸다",
       "url": "https://ridibooks.com/books/6057000055",
       "cover": "https://img.ridicdn.net/cover/6057000103/xxlarge"
+    },
+    {
+      "title": "국경의 아샤",
+      "url": "https://ridibooks.com/books/4158001267",
+      "cover": "https://img.ridicdn.net/cover/4158001330/xxlarge"
     },
     {
       "title": "완벽한 저주의 나쁜 예",
@@ -135,19 +135,19 @@
       "cover": "https://img.ridicdn.net/cover/3543003711/xxlarge"
     },
     {
+      "title": "도련님은 하녀에게 입을 맞추고 싶어서",
+      "url": "https://ridibooks.com/books/6407000001",
+      "cover": "https://img.ridicdn.net/cover/6407000019/xxlarge"
+    },
+    {
       "title": "소꿉친구들이 나를 죽이려 한다",
       "url": "https://ridibooks.com/books/5611000087",
       "cover": "https://img.ridicdn.net/cover/5611000355/xxlarge"
     },
     {
-      "title": "봄 불은 여우 불이라 [개정판]",
-      "url": "https://ridibooks.com/books/3776004050",
-      "cover": "https://img.ridicdn.net/cover/3776004079/xxlarge"
-    },
-    {
-      "title": "눈먼 짐승의 시간",
-      "url": "https://ridibooks.com/books/4928004518",
-      "cover": "https://img.ridicdn.net/cover/4928005747/xxlarge"
+      "title": "언아더 헤븐",
+      "url": "https://ridibooks.com/books/6283000001",
+      "cover": "https://img.ridicdn.net/cover/6283000108/xxlarge"
     },
     {
       "title": "악인 남편",
@@ -155,7 +155,7 @@
       "cover": "https://img.ridicdn.net/cover/6039000056/xxlarge"
     }
   ],
-  "updated_at": "2026-12-01T05:59:27+09:00",
+  "updated_at": "2026-12-01T18:52:44+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
