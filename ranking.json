@@ -58,14 +58,14 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dSXXxY/dJMcaauhaAk/5FcFW5dZNy2UONdzwzFeP1&filename=th3"
     },
     {
-      "title": "로그인 무림",
-      "url": "https://page.kakao.com/content/54872059",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bPdObq/dJMcad4876c/g2x6ruodJZkFHJsMkxh7pk&filename=th3"
-    },
-    {
       "title": "검신급 공무원의 회귀",
       "url": "https://page.kakao.com/content/65275943",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=cENslV/dJMcaiFQQwq/XMKxRoeCqUAN3IPvNxDWY1&filename=th3"
+    },
+    {
+      "title": "로그인 무림",
+      "url": "https://page.kakao.com/content/54872059",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bPdObq/dJMcad4876c/g2x6ruodJZkFHJsMkxh7pk&filename=th3"
     },
     {
       "title": "템빨",
@@ -73,24 +73,14 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bC9DPM/dJMcafMW4I4/kR0B2HMpIR4MYeGbBTtEAk&filename=th3"
     },
     {
+      "title": "SSS급 죽어야 사는 헌터",
+      "url": "https://page.kakao.com/content/56243215",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bS0P1I/dJMcabyZrWS/58kmPpAC44UGteY3uFmFH0&filename=th3"
+    },
+    {
       "title": "남편은 분명 성기사였는데",
       "url": "https://page.kakao.com/content/69490752",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=uWurl/dJMcabzwt8J/doauek06wUQdKNJrLvYZ4k&filename=th3"
-    },
-    {
-      "title": "샤크",
-      "url": "https://page.kakao.com/content/48990437",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ciJcwq/dJMcaa8nK8j/MjpQMkAlNGMYZOKQscyxY1&filename=th3"
-    },
-    {
-      "title": "우리 아빠는 천하제일인",
-      "url": "https://page.kakao.com/content/70160326",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=46Q95/dJMcahZCE0n/koNBIH7aVRy8WkhFx532d0&filename=th3"
-    },
-    {
-      "title": "눈먼 공작과 약혼했다",
-      "url": "https://page.kakao.com/content/68090786",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bcxwRR/dJMcahmh2RN/PiiTnk4eYmgpf3KARSUbFK&filename=th3"
     },
     {
       "title": "창귀무쌍",
@@ -98,9 +88,19 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=kftSp/dJMcagtFXUb/j9MQ1mmHMmYutqtuieusgK&filename=th3"
     },
     {
-      "title": "검은머리 미군 대원수",
-      "url": "https://page.kakao.com/content/68521464",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=hZU06/dJMb99SHW7S/m0FAdGPme43k5UBJpJuuBk&filename=th3"
+      "title": "시어머니지만 고부 갈등은 싫습니다",
+      "url": "https://page.kakao.com/content/66100724",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=qqfek/dJMcahqUVlq/qXUig8wpjXHRJvk9WKCkyk&filename=th3"
+    },
+    {
+      "title": "데뷔 못 하면 죽는 병 걸림",
+      "url": "https://page.kakao.com/content/59782511",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=j8EWZ/dJMcaiQIXFR/Q1U8X13TsNHAbvBkljGQek&filename=th3"
+    },
+    {
+      "title": "샤크",
+      "url": "https://page.kakao.com/content/48990437",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ciJcwq/dJMcaa8nK8j/MjpQMkAlNGMYZOKQscyxY1&filename=th3"
     }
   ],
   "ridi": [
@@ -155,7 +155,7 @@
       "cover": "https://img.ridicdn.net/cover/3776004208/xxlarge"
     }
   ],
-  "updated_at": "2026-12-05T08:41:38+09:00",
+  "updated_at": "2026-12-05T15:55:36+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
