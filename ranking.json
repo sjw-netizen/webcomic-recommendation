@@ -68,6 +68,11 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=cENslV/dJMcaiFQQwq/XMKxRoeCqUAN3IPvNxDWY1&filename=th3"
     },
     {
+      "title": "템빨",
+      "url": "https://page.kakao.com/content/54727849",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bC9DPM/dJMcafMW4I4/kR0B2HMpIR4MYeGbBTtEAk&filename=th3"
+    },
+    {
       "title": "로그인 무림",
       "url": "https://page.kakao.com/content/54872059",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bPdObq/dJMcad4876c/g2x6ruodJZkFHJsMkxh7pk&filename=th3"
@@ -78,29 +83,24 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=eegtt/dJMcagLX9NZ/eEZc2xDA3NhVepfQmbqxt0&filename=th3"
     },
     {
+      "title": "기프트",
+      "url": "https://page.kakao.com/content/60536198",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=c4Qdg7/hzKkZOKuSS/97T3ucr0mTipqCAhLvFcVk&filename=th3"
+    },
+    {
+      "title": "데뷔 못 하면 죽는 병 걸림",
+      "url": "https://page.kakao.com/content/59782511",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=j8EWZ/dJMcaiQIXFR/Q1U8X13TsNHAbvBkljGQek&filename=th3"
+    },
+    {
+      "title": "마법학교 앞점멸 천재가 되었다",
+      "url": "https://page.kakao.com/content/64227839",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=cYvxt1/dJMcah0OKzC/almKyqGDlHqRfapcaXbon0&filename=th3"
+    },
+    {
       "title": "검술명가 막내아들",
       "url": "https://page.kakao.com/content/59264548",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=QPRV9/dJMcah6hx33/fuPZqPkHIqxb4cjbST2rKk&filename=th3"
-    },
-    {
-      "title": "템빨",
-      "url": "https://page.kakao.com/content/54727849",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bC9DPM/dJMcafMW4I4/kR0B2HMpIR4MYeGbBTtEAk&filename=th3"
-    },
-    {
-      "title": "갓 오브 블랙필드",
-      "url": "https://page.kakao.com/content/54498159",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=8DP8F/dJMb99MLk28/6pJ7SiEqYXkYSciAYACKNK&filename=th3"
-    },
-    {
-      "title": "점괘보는 공녀님",
-      "url": "https://page.kakao.com/content/62596697",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bpLrC8/dJMcafozp6O/ulLjWvM9eOodnMf0MkIqvK&filename=th3"
-    },
-    {
-      "title": "총애를 거절하는데 왜 집착하나요",
-      "url": "https://page.kakao.com/content/64555234",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=wvhVX/dJMcaiFHvxY/k9sTAu7MvA5z1kpfc7Mqpk&filename=th3"
     }
   ],
   "ridi": [
@@ -132,7 +132,7 @@
     {
       "title": "빙의했더니 괴담이 돼 버렸다",
       "url": "https://ridibooks.com/books/6057000055",
-      "cover": "https://img.ridicdn.net/cover/6057000103/xxlarge"
+      "cover": "https://img.ridicdn.net/cover/6057000104/xxlarge"
     },
     {
       "title": "흑막님의 무죄를 주장합니다",
@@ -147,7 +147,7 @@
     {
       "title": "상류 사회",
       "url": "https://ridibooks.com/books/5536000001",
-      "cover": "https://img.ridicdn.net/cover/5536000116/xxlarge"
+      "cover": "https://img.ridicdn.net/cover/5536000117/xxlarge"
     },
     {
       "title": "상수리나무 아래",
@@ -155,7 +155,7 @@
       "cover": "https://img.ridicdn.net/cover/4766000172/xxlarge"
     }
   ],
-  "updated_at": "2026-12-06T12:51:15+09:00",
+  "updated_at": "2026-12-06T22:03:33+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
