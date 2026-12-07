@@ -58,14 +58,14 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=mllPK/dJMcafvcabD/OgHK2KLErG6kde1RPJceiK&filename=th3"
     },
     {
-      "title": "이번 생은 가주가 되겠습니다",
-      "url": "https://page.kakao.com/content/56566288",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SOvFC/dJMcaaUVxKE/TFaVuMuu4rut6IJw9C7UxK&filename=th3"
-    },
-    {
       "title": "기프트",
       "url": "https://page.kakao.com/content/60536198",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=c4Qdg7/hzKkZOKuSS/97T3ucr0mTipqCAhLvFcVk&filename=th3"
+    },
+    {
+      "title": "이번 생은 가주가 되겠습니다",
+      "url": "https://page.kakao.com/content/56566288",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SOvFC/dJMcaaUVxKE/TFaVuMuu4rut6IJw9C7UxK&filename=th3"
     },
     {
       "title": "북부 대공",
@@ -73,9 +73,14 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dSXXxY/dJMcaauhaAk/5FcFW5dZNy2UONdzwzFeP1&filename=th3"
     },
     {
-      "title": "나는 이 빙의를 끝내려 한다",
-      "url": "https://page.kakao.com/content/71166123",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=CJ5fC/dJMcajxyWcK/026k1HBmFw1bP0vP6rQTh0&filename=th3"
+      "title": "로그인 무림",
+      "url": "https://page.kakao.com/content/54872059",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bPdObq/dJMcad4876c/g2x6ruodJZkFHJsMkxh7pk&filename=th3"
+    },
+    {
+      "title": "템빨",
+      "url": "https://page.kakao.com/content/54727849",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bC9DPM/dJMcafMW4I4/kR0B2HMpIR4MYeGbBTtEAk&filename=th3"
     },
     {
       "title": "검신급 공무원의 회귀",
@@ -83,24 +88,19 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=cENslV/dJMcaiFQQwq/XMKxRoeCqUAN3IPvNxDWY1&filename=th3"
     },
     {
-      "title": "나 혼자만 레벨업 [단행본]",
-      "url": "https://page.kakao.com/content/65103162",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bf6bX3/dJMcabJzeMv/KJJfGhvC6DaRb492Ru5WR1&filename=th3"
+      "title": "나는 이 빙의를 끝내려 한다",
+      "url": "https://page.kakao.com/content/71166123",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=CJ5fC/dJMcajxyWcK/026k1HBmFw1bP0vP6rQTh0&filename=th3"
     },
     {
-      "title": "이계 검왕 생존기",
-      "url": "https://page.kakao.com/content/54204320",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=Hf0By/dJMcafzp3UU/0yNeNgi6SWV8KzAvtQg2FK&filename=th3"
+      "title": "악당을 바르게 키워보겠습니다",
+      "url": "https://page.kakao.com/content/68742662",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=uqypg/dJMcadkewQq/2YRLZ7VPXHUi2fkrMuhXpk&filename=th3"
     },
     {
-      "title": "로그인 무림",
-      "url": "https://page.kakao.com/content/54872059",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bPdObq/dJMcad4876c/g2x6ruodJZkFHJsMkxh7pk&filename=th3"
-    },
-    {
-      "title": "황제와 비밀 연애 중인데 나는 그걸 몰라",
-      "url": "https://page.kakao.com/content/69283472",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=hjs9m/dJMcah7Lcpd/zDp1VDyuvK0Cm5BHqmnrrK&filename=th3"
+      "title": "데뷔 못 하면 죽는 병 걸림",
+      "url": "https://page.kakao.com/content/59782511",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=j8EWZ/dJMcaiQIXFR/Q1U8X13TsNHAbvBkljGQek&filename=th3"
     }
   ],
   "ridi": [
@@ -155,7 +155,7 @@
       "cover": "https://img.ridicdn.net/cover/4895004310/xxlarge"
     }
   ],
-  "updated_at": "2026-12-07T12:09:38+09:00",
+  "updated_at": "2026-12-07T23:54:09+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
