@@ -58,9 +58,19 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=m43SG/dJMcafvvQtg/Q5oGTwrf4PHJ6LQrsxK6uk&filename=th3"
     },
     {
+      "title": "기프트",
+      "url": "https://page.kakao.com/content/60536198",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=c4Qdg7/hzKkZOKuSS/97T3ucr0mTipqCAhLvFcVk&filename=th3"
+    },
+    {
       "title": "픽 미 업!",
       "url": "https://page.kakao.com/content/60914825",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=yk7fM/dJMcabylQTY/5U5J4oLkHTzceagcUKsHH0&filename=th3"
+    },
+    {
+      "title": "로그인 무림",
+      "url": "https://page.kakao.com/content/54872059",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bPdObq/dJMcad4876c/g2x6ruodJZkFHJsMkxh7pk&filename=th3"
     },
     {
       "title": "나 혼자만 레벨업 : 라그나로크",
@@ -68,24 +78,9 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bcncro/dJMb992JnR6/vsRxZyL9isfkQntD8zwIN1&filename=th3"
     },
     {
-      "title": "기프트",
-      "url": "https://page.kakao.com/content/60536198",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=c4Qdg7/hzKkZOKuSS/97T3ucr0mTipqCAhLvFcVk&filename=th3"
-    },
-    {
-      "title": "블러드레인3: 파천황",
-      "url": "https://page.kakao.com/content/70743557",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bnLjMZ/dJMcabsEure/kFTWxdhFRVk0IP29Bwjl31&filename=th3"
-    },
-    {
-      "title": "잊혀진 들판",
-      "url": "https://page.kakao.com/content/69141031",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=o8o96/dJMcagea3Xu/Xtnu2mYEZc3YCh0Y71JLyk&filename=th3"
-    },
-    {
-      "title": "관존 이강진",
-      "url": "https://page.kakao.com/content/60105861",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=eVV1V/hAJmzJdgCL/Rk8Qte6RhKT6Y9huBxLy8K&filename=th3"
+      "title": "템빨",
+      "url": "https://page.kakao.com/content/54727849",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bC9DPM/dJMcafMW4I4/kR0B2HMpIR4MYeGbBTtEAk&filename=th3"
     },
     {
       "title": "북부 대공",
@@ -93,14 +88,19 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dSXXxY/dJMcaauhaAk/5FcFW5dZNy2UONdzwzFeP1&filename=th3"
     },
     {
-      "title": "템빨",
-      "url": "https://page.kakao.com/content/54727849",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bC9DPM/dJMcafMW4I4/kR0B2HMpIR4MYeGbBTtEAk&filename=th3"
+      "title": "블러드레인3: 파천황",
+      "url": "https://page.kakao.com/content/70743557",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bnLjMZ/dJMcabsEure/kFTWxdhFRVk0IP29Bwjl31&filename=th3"
     },
     {
-      "title": "남편 맞이",
-      "url": "https://page.kakao.com/content/71415918",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ASwXh/dJMcadDXqYS/G1Yx9C9De9p5QPbtjUyJrK&filename=th3"
+      "title": "이번 생은 가주가 되겠습니다",
+      "url": "https://page.kakao.com/content/56566288",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SOvFC/dJMcaaUVxKE/TFaVuMuu4rut6IJw9C7UxK&filename=th3"
+    },
+    {
+      "title": "검신급 공무원의 회귀",
+      "url": "https://page.kakao.com/content/65275943",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=cENslV/dJMcaiFQQwq/XMKxRoeCqUAN3IPvNxDWY1&filename=th3"
     }
   ],
   "ridi": [
@@ -113,6 +113,11 @@
       "title": "삭풍이 불어오면",
       "url": "https://ridibooks.com/books/6400000001",
       "cover": "https://img.ridicdn.net/cover/6400000020/xxlarge"
+    },
+    {
+      "title": "블랙우드 경은 하녀의 죽음에 책임이 있다",
+      "url": "https://ridibooks.com/books/4158001245",
+      "cover": "https://img.ridicdn.net/cover/4158001332/xxlarge"
     },
     {
       "title": "던전을 그리는 화가",
@@ -140,14 +145,9 @@
       "cover": "https://img.ridicdn.net/cover/4158001331/xxlarge"
     },
     {
-      "title": "도련님은 하녀에게 입을 맞추고 싶어서",
-      "url": "https://ridibooks.com/books/6407000001",
-      "cover": "https://img.ridicdn.net/cover/6407000020/xxlarge"
-    },
-    {
-      "title": "완벽한 저주의 나쁜 예",
-      "url": "https://ridibooks.com/books/3543003558",
-      "cover": "https://img.ridicdn.net/cover/3543003714/xxlarge"
+      "title": "구룡성광시연가",
+      "url": "https://ridibooks.com/books/6121000623",
+      "cover": "https://img.ridicdn.net/cover/6121000623/xxlarge"
     },
     {
       "title": "상수리나무 아래",
@@ -155,7 +155,7 @@
       "cover": "https://img.ridicdn.net/cover/4766000172/xxlarge"
     }
   ],
-  "updated_at": "2026-12-10T01:11:49+09:00",
+  "updated_at": "2026-12-10T15:39:28+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
