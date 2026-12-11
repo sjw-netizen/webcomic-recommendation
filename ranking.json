@@ -53,14 +53,14 @@
   ],
   "kakao": [
     {
-      "title": "멍문세가를 호령하는 아기 고양이입니다",
-      "url": "https://page.kakao.com/content/69186189",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=1RUwb/dJMcadYTEVp/aNwGJFubIlYHUKXkTNw9Ck&filename=th3"
-    },
-    {
       "title": "남편을 내 편으로 만드는 방법",
       "url": "https://page.kakao.com/content/57854767",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ik6AD/dJMcajx0ZAQ/j0WnOIyKV3yhrZ2pdZsirK&filename=th3"
+    },
+    {
+      "title": "멍문세가를 호령하는 아기 고양이입니다",
+      "url": "https://page.kakao.com/content/69186189",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=1RUwb/dJMcadYTEVp/aNwGJFubIlYHUKXkTNw9Ck&filename=th3"
     },
     {
       "title": "엄마가 계약결혼 했다",
@@ -68,24 +68,14 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=m43SG/dJMcafvvQtg/Q5oGTwrf4PHJ6LQrsxK6uk&filename=th3"
     },
     {
-      "title": "천재 궁수의 스트리밍",
-      "url": "https://page.kakao.com/content/64007563",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bGvbYs/dJMcadRB8Bd/tVJDKqMcohl6Kyycgzlk80&filename=th3"
-    },
-    {
-      "title": "템빨",
-      "url": "https://page.kakao.com/content/54727849",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bC9DPM/dJMcafMW4I4/kR0B2HMpIR4MYeGbBTtEAk&filename=th3"
-    },
-    {
       "title": "기프트",
       "url": "https://page.kakao.com/content/60536198",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=c4Qdg7/hzKkZOKuSS/97T3ucr0mTipqCAhLvFcVk&filename=th3"
     },
     {
-      "title": "공주보다 시녀가 천직이었습니다",
-      "url": "https://page.kakao.com/content/63655107",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dgFYj/dJMcajdoYUt/kMCoSCkYdIZPrK0qeuYn40&filename=th3"
+      "title": "천재 궁수의 스트리밍",
+      "url": "https://page.kakao.com/content/64007563",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bGvbYs/dJMcadRB8Bd/tVJDKqMcohl6Kyycgzlk80&filename=th3"
     },
     {
       "title": "검신급 공무원의 회귀",
@@ -93,14 +83,24 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=cENslV/dJMcaiFQQwq/XMKxRoeCqUAN3IPvNxDWY1&filename=th3"
     },
     {
-      "title": "픽 미 업!",
-      "url": "https://page.kakao.com/content/60914825",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=yk7fM/dJMcabylQTY/5U5J4oLkHTzceagcUKsHH0&filename=th3"
+      "title": "로그인 무림",
+      "url": "https://page.kakao.com/content/54872059",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bPdObq/dJMcad4876c/g2x6ruodJZkFHJsMkxh7pk&filename=th3"
     },
     {
-      "title": "네 목을 비트는 새벽",
-      "url": "https://page.kakao.com/content/67971553",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bljrB7/dJMcaiwS5Qs/4QBAUglmbhDkkS1e7GWG00&filename=th3"
+      "title": "북부 대공",
+      "url": "https://page.kakao.com/content/63849899",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dSXXxY/dJMcaauhaAk/5FcFW5dZNy2UONdzwzFeP1&filename=th3"
+    },
+    {
+      "title": "템빨",
+      "url": "https://page.kakao.com/content/54727849",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bC9DPM/dJMcafMW4I4/kR0B2HMpIR4MYeGbBTtEAk&filename=th3"
+    },
+    {
+      "title": "데뷔 못 하면 죽는 병 걸림",
+      "url": "https://page.kakao.com/content/59782511",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=j8EWZ/dJMcaiQIXFR/Q1U8X13TsNHAbvBkljGQek&filename=th3"
     }
   ],
   "ridi": [
@@ -155,7 +155,7 @@
       "cover": "https://img.ridicdn.net/cover/6067000245/xxlarge"
     }
   ],
-  "updated_at": "2026-12-11T08:52:40+09:00",
+  "updated_at": "2026-12-11T23:24:29+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
