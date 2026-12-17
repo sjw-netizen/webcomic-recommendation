@@ -73,19 +73,9 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dwRkdT/dJMcaiMzMps/Y8BiRdvbKNKhT9vW02ceS0&filename=th3"
     },
     {
-      "title": "눈먼 공작과 약혼했다",
-      "url": "https://page.kakao.com/content/68090786",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bcxwRR/dJMcahmh2RN/PiiTnk4eYmgpf3KARSUbFK&filename=th3"
-    },
-    {
       "title": "나 혼자만 레벨업 : 라그나로크",
       "url": "https://page.kakao.com/content/64612703",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=b2xB6m/dJMcafCqLbA/AYzDpZaG7VyV2JaJNZwQMK&filename=th3"
-    },
-    {
-      "title": "이번 생은 가주가 되겠습니다",
-      "url": "https://page.kakao.com/content/56566288",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SOvFC/dJMcaaUVxKE/TFaVuMuu4rut6IJw9C7UxK&filename=th3"
     },
     {
       "title": "템빨",
@@ -93,14 +83,24 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bC9DPM/dJMcafMW4I4/kR0B2HMpIR4MYeGbBTtEAk&filename=th3"
     },
     {
+      "title": "눈먼 공작과 약혼했다",
+      "url": "https://page.kakao.com/content/68090786",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bcxwRR/dJMcahmh2RN/PiiTnk4eYmgpf3KARSUbFK&filename=th3"
+    },
+    {
+      "title": "네크로맨서 학교의 소환천재",
+      "url": "https://page.kakao.com/content/62727430",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=buOoKk/dJMcagmhABS/vknP6GO3dZbCU5XyQEDiZ0&filename=th3"
+    },
+    {
+      "title": "재앙급 영웅님이 귀환하셨다",
+      "url": "https://page.kakao.com/content/58474045",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=b3IJSK/dJMcai4fhkV/CjATPsXsEQmEEum5Lslcr0&filename=th3"
+    },
+    {
       "title": "기프트",
       "url": "https://page.kakao.com/content/60536198",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=c4Qdg7/hzKkZOKuSS/97T3ucr0mTipqCAhLvFcVk&filename=th3"
-    },
-    {
-      "title": "무한의 마법사",
-      "url": "https://page.kakao.com/content/60910969",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bjfcFA/dJMcabe61lY/0YGEBdSrXb3jCN7iE4EznK&filename=th3"
     }
   ],
   "ridi": [
@@ -110,9 +110,14 @@
       "cover": "https://img.ridicdn.net/cover/6400000021/xxlarge"
     },
     {
-      "title": "빙의했더니 괴담이 돼 버렸다",
-      "url": "https://ridibooks.com/books/6057000055",
-      "cover": "https://img.ridicdn.net/cover/6057000105/xxlarge"
+      "title": "세상만 구하고 은퇴하겠습니다",
+      "url": "https://ridibooks.com/books/1746023143",
+      "cover": "https://img.ridicdn.net/cover/1746037286/xxlarge"
+    },
+    {
+      "title": "블랙우드 경은 하녀의 죽음에 책임이 있다",
+      "url": "https://ridibooks.com/books/4158001245",
+      "cover": "https://img.ridicdn.net/cover/4158001333/xxlarge"
     },
     {
       "title": "록사나 : 여주인공의 오빠를 지키는 방법",
@@ -125,14 +130,14 @@
       "cover": "https://img.ridicdn.net/cover/6344000031/xxlarge"
     },
     {
+      "title": "빙의했더니 괴담이 돼 버렸다",
+      "url": "https://ridibooks.com/books/6057000055",
+      "cover": "https://img.ridicdn.net/cover/6057000105/xxlarge"
+    },
+    {
       "title": "상류 사회",
       "url": "https://ridibooks.com/books/5536000001",
       "cover": "https://img.ridicdn.net/cover/5536000118/xxlarge"
-    },
-    {
-      "title": "국경의 아샤",
-      "url": "https://ridibooks.com/books/4158001267",
-      "cover": "https://img.ridicdn.net/cover/4158001336/xxlarge"
     },
     {
       "title": "던전을 그리는 화가",
@@ -140,22 +145,17 @@
       "cover": "https://img.ridicdn.net/cover/6305000036/xxlarge"
     },
     {
-      "title": "도련님은 하녀에게 입을 맞추고 싶어서",
-      "url": "https://ridibooks.com/books/6407000001",
-      "cover": "https://img.ridicdn.net/cover/6407000021/xxlarge"
+      "title": "국경의 아샤",
+      "url": "https://ridibooks.com/books/4158001267",
+      "cover": "https://img.ridicdn.net/cover/4158001336/xxlarge"
     },
     {
       "title": "완벽한 저주의 나쁜 예",
       "url": "https://ridibooks.com/books/3543003558",
       "cover": "https://img.ridicdn.net/cover/3543003715/xxlarge"
-    },
-    {
-      "title": "악인 남편",
-      "url": "https://ridibooks.com/books/6039000001",
-      "cover": "https://img.ridicdn.net/cover/6039000058/xxlarge"
     }
   ],
-  "updated_at": "2026-12-17T03:46:23+09:00",
+  "updated_at": "2026-12-17T09:48:42+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
