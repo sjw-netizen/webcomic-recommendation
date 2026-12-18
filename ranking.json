@@ -58,24 +58,9 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=cd3qOF/dJMb993jQ1N/tfVVcrbqk5k1p6uJegCPmK&filename=th3"
     },
     {
-      "title": "SSS급 죽어야 사는 헌터",
-      "url": "https://page.kakao.com/content/56243215",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bS0P1I/dJMcabyZrWS/58kmPpAC44UGteY3uFmFH0&filename=th3"
-    },
-    {
       "title": "주인공을 입양했더니 장르가 바뀌었다",
       "url": "https://page.kakao.com/content/67759999",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ekgf8a/dJMcafvFIGJ/aRkKNep6bKTf8SaMrmHdKK&filename=th3"
-    },
-    {
-      "title": "엄마가 계약결혼 했다",
-      "url": "https://page.kakao.com/content/59882406",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=m43SG/dJMcafvvQtg/Q5oGTwrf4PHJ6LQrsxK6uk&filename=th3"
-    },
-    {
-      "title": "남편을 내 편으로 만드는 방법",
-      "url": "https://page.kakao.com/content/57854767",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ik6AD/dJMcajx0ZAQ/j0WnOIyKV3yhrZ2pdZsirK&filename=th3"
     },
     {
       "title": "점괘보는 공녀님",
@@ -83,9 +68,14 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dwRkdT/dJMcaiMzMps/Y8BiRdvbKNKhT9vW02ceS0&filename=th3"
     },
     {
-      "title": "나 혼자 EX급 소환수",
-      "url": "https://page.kakao.com/content/68303310",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dckHdb/dJMcah4Ii3h/cxQcIq8QsPvB8GmmfE8quk&filename=th3"
+      "title": "SSS급 죽어야 사는 헌터",
+      "url": "https://page.kakao.com/content/56243215",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bS0P1I/dJMcabyZrWS/58kmPpAC44UGteY3uFmFH0&filename=th3"
+    },
+    {
+      "title": "엄마가 계약결혼 했다",
+      "url": "https://page.kakao.com/content/59882406",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=m43SG/dJMcafvvQtg/Q5oGTwrf4PHJ6LQrsxK6uk&filename=th3"
     },
     {
       "title": "템빨",
@@ -93,14 +83,24 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=WyBkf/dJMcaagVtWd/05fDw9xMUhCDPXCXly38S0&filename=th3"
     },
     {
-      "title": "천재 궁수의 스트리밍",
-      "url": "https://page.kakao.com/content/64007563",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bGvbYs/dJMcadRB8Bd/tVJDKqMcohl6Kyycgzlk80&filename=th3"
-    },
-    {
       "title": "기프트",
       "url": "https://page.kakao.com/content/60536198",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=c4Qdg7/hzKkZOKuSS/97T3ucr0mTipqCAhLvFcVk&filename=th3"
+    },
+    {
+      "title": "나 혼자 EX급 소환수",
+      "url": "https://page.kakao.com/content/68303310",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dckHdb/dJMcah4Ii3h/cxQcIq8QsPvB8GmmfE8quk&filename=th3"
+    },
+    {
+      "title": "사생아 공주로 살아남기",
+      "url": "https://page.kakao.com/content/59761866",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=vwHAP/dJMcacKqDH0/SEHIKKdR8KDZu8diBdcfJ0&filename=th3"
+    },
+    {
+      "title": "남편을 내 편으로 만드는 방법",
+      "url": "https://page.kakao.com/content/57854767",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ik6AD/dJMcajx0ZAQ/j0WnOIyKV3yhrZ2pdZsirK&filename=th3"
     }
   ],
   "ridi": [
@@ -155,7 +155,7 @@
       "cover": "https://img.ridicdn.net/cover/6400000021/xxlarge"
     }
   ],
-  "updated_at": "2026-12-18T13:43:23+09:00",
+  "updated_at": "2026-12-18T20:01:24+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
