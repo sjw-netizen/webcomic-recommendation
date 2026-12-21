@@ -53,14 +53,19 @@
   ],
   "kakao": [
     {
+      "title": "이번 생은 가주가 되겠습니다",
+      "url": "https://page.kakao.com/content/56566288",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SOvFC/dJMcaaUVxKE/TFaVuMuu4rut6IJw9C7UxK&filename=th3"
+    },
+    {
       "title": "남편을 내 편으로 만드는 방법",
       "url": "https://page.kakao.com/content/57854767",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ik6AD/dJMcajx0ZAQ/j0WnOIyKV3yhrZ2pdZsirK&filename=th3"
     },
     {
-      "title": "이번 생은 가주가 되겠습니다",
-      "url": "https://page.kakao.com/content/56566288",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SOvFC/dJMcaaUVxKE/TFaVuMuu4rut6IJw9C7UxK&filename=th3"
+      "title": "신과 함께 레벨업",
+      "url": "https://page.kakao.com/content/57311327",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=KH0YK/dJMcafQcBMZ/7HtK4IDEl9HSxXt8Wx5Ekk&filename=th3"
     },
     {
       "title": "점괘보는 공녀님",
@@ -68,14 +73,9 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dwRkdT/dJMcaiMzMps/Y8BiRdvbKNKhT9vW02ceS0&filename=th3"
     },
     {
-      "title": "이번 생은 우주대스타",
-      "url": "https://page.kakao.com/content/62680775",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=REkDl/hAFrKuKYh3/bGEQM9HOiuVGAzSDTLruO1&filename=th3"
-    },
-    {
-      "title": "신과 함께 레벨업",
-      "url": "https://page.kakao.com/content/57311327",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=MjXHi/dJMcaiFZkm2/KTOa56jooLwK8RmmGtvxBk&filename=th3"
+      "title": "템빨",
+      "url": "https://page.kakao.com/content/54727849",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=WyBkf/dJMcaagVtWd/05fDw9xMUhCDPXCXly38S0&filename=th3"
     },
     {
       "title": "2레벨로 회귀한 무신",
@@ -83,14 +83,14 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dVlQj0/dJMcai52cGs/d66aM4dQ5DdRbIKecbY6eK&filename=th3"
     },
     {
-      "title": "템빨",
-      "url": "https://page.kakao.com/content/54727849",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=WyBkf/dJMcaagVtWd/05fDw9xMUhCDPXCXly38S0&filename=th3"
+      "title": "이번 생은 우주대스타",
+      "url": "https://page.kakao.com/content/62680775",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=REkDl/hAFrKuKYh3/bGEQM9HOiuVGAzSDTLruO1&filename=th3"
     },
     {
-      "title": "대공가 민폐 영애는 혼자 살고 싶습니다",
-      "url": "https://page.kakao.com/content/71738682",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=chJMpO/dJMcaaHWTE7/tlvlUhjUQSZZamoQuD1Qfk&filename=th3"
+      "title": "천하제일인의 소꿉친구",
+      "url": "https://page.kakao.com/content/64688681",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=zzXnJ/dJMcacMDhDx/SOJpm2CS58MJYqLoyneZrk&filename=th3"
     },
     {
       "title": "엄마가 계약결혼 했다",
@@ -98,16 +98,36 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=m43SG/dJMcafvvQtg/Q5oGTwrf4PHJ6LQrsxK6uk&filename=th3"
     },
     {
-      "title": "망나니 악녀가 돌아왔다",
-      "url": "https://page.kakao.com/content/69760545",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=RHDC7/dJMcaaVmlUS/qQi3HnQC7rixe1COpP2Hk0&filename=th3"
+      "title": "묵향 다크레이디",
+      "url": "https://page.kakao.com/content/53216022",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bt3Ep9/dJMcah454Q3/GcFqj7yipgyYo4um9vW6P1&filename=th3"
     }
   ],
   "ridi": [
     {
+      "title": "상류 사회",
+      "url": "https://ridibooks.com/books/5536000001",
+      "cover": "https://img.ridicdn.net/cover/5536000119/xxlarge"
+    },
+    {
       "title": "록사나 : 여주인공의 오빠를 지키는 방법",
       "url": "https://ridibooks.com/books/4921002551",
       "cover": "https://img.ridicdn.net/cover/4921003375/xxlarge"
+    },
+    {
+      "title": "빙의했더니 괴담이 돼 버렸다",
+      "url": "https://ridibooks.com/books/6057000055",
+      "cover": "https://img.ridicdn.net/cover/6057000106/xxlarge"
+    },
+    {
+      "title": "국경의 아샤",
+      "url": "https://ridibooks.com/books/4158001267",
+      "cover": "https://img.ridicdn.net/cover/4158001339/xxlarge"
+    },
+    {
+      "title": "완벽한 저주의 나쁜 예",
+      "url": "https://ridibooks.com/books/3543003558",
+      "cover": "https://img.ridicdn.net/cover/3543003720/xxlarge"
     },
     {
       "title": "이세계 착각 헌터",
@@ -120,42 +140,22 @@
       "cover": "https://img.ridicdn.net/cover/4766000172/xxlarge"
     },
     {
+      "title": "소꿉친구들이 나를 죽이려 한다",
+      "url": "https://ridibooks.com/books/5611000087",
+      "cover": "https://img.ridicdn.net/cover/5611000358/xxlarge"
+    },
+    {
+      "title": "눈먼 짐승의 시간",
+      "url": "https://ridibooks.com/books/4928004518",
+      "cover": "https://img.ridicdn.net/cover/4928004518/xxlarge"
+    },
+    {
       "title": "악인 남편",
       "url": "https://ridibooks.com/books/6039000001",
       "cover": "https://img.ridicdn.net/cover/6039000059/xxlarge"
-    },
-    {
-      "title": "오월의 정원에서",
-      "url": "https://ridibooks.com/books/6253000001",
-      "cover": "https://img.ridicdn.net/cover/6253000034/xxlarge"
-    },
-    {
-      "title": "안개를 삼킨 나비",
-      "url": "https://ridibooks.com/books/5208000065",
-      "cover": "https://img.ridicdn.net/cover/5208000108/xxlarge"
-    },
-    {
-      "title": "나를 홀린 이웃집 스타",
-      "url": "https://ridibooks.com/books/4895003124",
-      "cover": "https://img.ridicdn.net/cover/4895004385/xxlarge"
-    },
-    {
-      "title": "던전을 그리는 화가",
-      "url": "https://ridibooks.com/books/6305000001",
-      "cover": "https://img.ridicdn.net/cover/6305000036/xxlarge"
-    },
-    {
-      "title": "세상만 구하고 은퇴하겠습니다",
-      "url": "https://ridibooks.com/books/1746023143",
-      "cover": "https://img.ridicdn.net/cover/1746037286/xxlarge"
-    },
-    {
-      "title": "적국의 왕자로 사는 법",
-      "url": "https://ridibooks.com/books/5337000001",
-      "cover": "https://img.ridicdn.net/cover/5337000132/xxlarge"
     }
   ],
-  "updated_at": "2026-12-21T06:18:34+09:00",
+  "updated_at": "2026-12-21T10:00:01+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
