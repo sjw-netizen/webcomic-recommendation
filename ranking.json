@@ -53,14 +53,14 @@
   ],
   "kakao": [
     {
-      "title": "이번 생은 가주가 되겠습니다",
-      "url": "https://page.kakao.com/content/56566288",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SOvFC/dJMcaaUVxKE/TFaVuMuu4rut6IJw9C7UxK&filename=th3"
-    },
-    {
       "title": "남편을 내 편으로 만드는 방법",
       "url": "https://page.kakao.com/content/57854767",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ik6AD/dJMcajx0ZAQ/j0WnOIyKV3yhrZ2pdZsirK&filename=th3"
+    },
+    {
+      "title": "이번 생은 가주가 되겠습니다",
+      "url": "https://page.kakao.com/content/56566288",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SOvFC/dJMcaaUVxKE/TFaVuMuu4rut6IJw9C7UxK&filename=th3"
     },
     {
       "title": "신과 함께 레벨업",
@@ -73,24 +73,24 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dwRkdT/dJMcaiMzMps/Y8BiRdvbKNKhT9vW02ceS0&filename=th3"
     },
     {
-      "title": "템빨",
-      "url": "https://page.kakao.com/content/54727849",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=WyBkf/dJMcaagVtWd/05fDw9xMUhCDPXCXly38S0&filename=th3"
-    },
-    {
-      "title": "2레벨로 회귀한 무신",
-      "url": "https://page.kakao.com/content/62302584",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dVlQj0/dJMcai52cGs/d66aM4dQ5DdRbIKecbY6eK&filename=th3"
-    },
-    {
       "title": "이번 생은 우주대스타",
       "url": "https://page.kakao.com/content/62680775",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=REkDl/hAFrKuKYh3/bGEQM9HOiuVGAzSDTLruO1&filename=th3"
     },
     {
-      "title": "천하제일인의 소꿉친구",
-      "url": "https://page.kakao.com/content/64688681",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=zzXnJ/dJMcacMDhDx/SOJpm2CS58MJYqLoyneZrk&filename=th3"
+      "title": "템빨",
+      "url": "https://page.kakao.com/content/54727849",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=WyBkf/dJMcaagVtWd/05fDw9xMUhCDPXCXly38S0&filename=th3"
+    },
+    {
+      "title": "SSS급 죽어야 사는 헌터",
+      "url": "https://page.kakao.com/content/56243215",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bS0P1I/dJMcabyZrWS/58kmPpAC44UGteY3uFmFH0&filename=th3"
+    },
+    {
+      "title": "대공가 민폐 영애는 혼자 살고 싶습니다",
+      "url": "https://page.kakao.com/content/71738682",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=chJMpO/dJMcaaHWTE7/tlvlUhjUQSZZamoQuD1Qfk&filename=th3"
     },
     {
       "title": "엄마가 계약결혼 했다",
@@ -98,9 +98,9 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=m43SG/dJMcafvvQtg/Q5oGTwrf4PHJ6LQrsxK6uk&filename=th3"
     },
     {
-      "title": "묵향 다크레이디",
-      "url": "https://page.kakao.com/content/53216022",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bt3Ep9/dJMcah454Q3/GcFqj7yipgyYo4um9vW6P1&filename=th3"
+      "title": "2레벨로 회귀한 무신",
+      "url": "https://page.kakao.com/content/62302584",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dVlQj0/dJMcai52cGs/d66aM4dQ5DdRbIKecbY6eK&filename=th3"
     }
   ],
   "ridi": [
@@ -155,7 +155,7 @@
       "cover": "https://img.ridicdn.net/cover/6039000059/xxlarge"
     }
   ],
-  "updated_at": "2026-12-21T10:00:01+09:00",
+  "updated_at": "2026-12-21T16:08:58+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
