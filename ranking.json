@@ -53,11 +53,6 @@
   ],
   "kakao": [
     {
-      "title": "무한의 마법사",
-      "url": "https://page.kakao.com/content/60910969",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=lMJKo/dJMcaiMDciQ/7g5b1s3jLKNXMo2O0tFpV1&filename=th3"
-    },
-    {
       "title": "이번 생은 가주가 되겠습니다",
       "url": "https://page.kakao.com/content/56566288",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SOvFC/dJMcaaUVxKE/TFaVuMuu4rut6IJw9C7UxK&filename=th3"
@@ -66,6 +61,11 @@
       "title": "남편을 내 편으로 만드는 방법",
       "url": "https://page.kakao.com/content/57854767",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ik6AD/dJMcajx0ZAQ/j0WnOIyKV3yhrZ2pdZsirK&filename=th3"
+    },
+    {
+      "title": "무한의 마법사",
+      "url": "https://page.kakao.com/content/60910969",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=lMJKo/dJMcaiMDciQ/7g5b1s3jLKNXMo2O0tFpV1&filename=th3"
     },
     {
       "title": "시그리드",
@@ -88,19 +88,19 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=dwRkdT/dJMcaiMzMps/Y8BiRdvbKNKhT9vW02ceS0&filename=th3"
     },
     {
-      "title": "남궁세가 손녀딸의 귀환",
-      "url": "https://page.kakao.com/content/67342358",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ca9yQP/dJMcah7lz4D/zSGVvQVb7kYrxKf7uRf7TK&filename=th3"
+      "title": "템빨",
+      "url": "https://page.kakao.com/content/54727849",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=WyBkf/dJMcaagVtWd/05fDw9xMUhCDPXCXly38S0&filename=th3"
     },
     {
-      "title": "악녀라서 편하고 좋은데요?",
-      "url": "https://page.kakao.com/content/60728286",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=l0XA3/dJMcafGm4Gv/bTK9hRj7Wf6VYZWBqL7df0&filename=th3"
+      "title": "신과 함께 레벨업",
+      "url": "https://page.kakao.com/content/57311327",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=KH0YK/dJMcafQcBMZ/7HtK4IDEl9HSxXt8Wx5Ekk&filename=th3"
     },
     {
-      "title": "미친 빌런이 정신을 되찾음",
-      "url": "https://page.kakao.com/content/70776768",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=Cb7FY/dJMcagnMPhn/IW2Aq16bm8XQwX8o5iLmo0&filename=th3"
+      "title": "엄마가 계약결혼 했다",
+      "url": "https://page.kakao.com/content/59882406",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=m43SG/dJMcafvvQtg/Q5oGTwrf4PHJ6LQrsxK6uk&filename=th3"
     }
   ],
   "ridi": [
@@ -155,7 +155,7 @@
       "cover": "https://img.ridicdn.net/cover/4928004518/xxlarge"
     }
   ],
-  "updated_at": "2026-12-23T11:00:27+09:00",
+  "updated_at": "2026-12-23T18:42:44+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
