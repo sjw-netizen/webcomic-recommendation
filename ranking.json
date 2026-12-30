@@ -63,24 +63,9 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=kBnLC/dJMcaaBiGvT/9vD5TSc6Xctyw1KYuLlOuK&filename=th3"
     },
     {
-      "title": "잊혀진 들판",
-      "url": "https://page.kakao.com/content/69141031",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=o8o96/dJMcagea3Xu/Xtnu2mYEZc3YCh0Y71JLyk&filename=th3"
-    },
-    {
       "title": "당신의 눈동자에 건배를",
       "url": "https://page.kakao.com/content/71427973",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=blEArG/dJMcagOC7wg/1NjDcTIbPSXubrOXhC2wd1&filename=th3"
-    },
-    {
-      "title": "아기 후궁님은 조용히 살고 싶어",
-      "url": "https://page.kakao.com/content/61483612",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=BsZnL/hAMhqCqTuu/LEieAdknP0LWcMRtAMzsGk&filename=th3"
-    },
-    {
-      "title": "남편을 내 편으로 만드는 방법",
-      "url": "https://page.kakao.com/content/57854767",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ik6AD/dJMcajx0ZAQ/j0WnOIyKV3yhrZ2pdZsirK&filename=th3"
     },
     {
       "title": "무한의 마법사",
@@ -88,9 +73,19 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=yhNbL/dJMcaiF7HSr/WDUb0JOZWascx979dKpcoK&filename=th3"
     },
     {
-      "title": "미친 빌런이 정신을 되찾음",
-      "url": "https://page.kakao.com/content/70776768",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=kEFB1/dJMcadSakAd/4WkMT16egolqfCmDlc8p4k&filename=th3"
+      "title": "남편을 내 편으로 만드는 방법",
+      "url": "https://page.kakao.com/content/57854767",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ik6AD/dJMcajx0ZAQ/j0WnOIyKV3yhrZ2pdZsirK&filename=th3"
+    },
+    {
+      "title": "잊혀진 들판",
+      "url": "https://page.kakao.com/content/69141031",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=o8o96/dJMcagea3Xu/Xtnu2mYEZc3YCh0Y71JLyk&filename=th3"
+    },
+    {
+      "title": "아기 후궁님은 조용히 살고 싶어",
+      "url": "https://page.kakao.com/content/61483612",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=BsZnL/hAMhqCqTuu/LEieAdknP0LWcMRtAMzsGk&filename=th3"
     },
     {
       "title": "사랑받는 막내는 처음이라",
@@ -101,6 +96,11 @@
       "title": "황자의 보모, 특기는 암살입니다",
       "url": "https://page.kakao.com/content/69276368",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=b0cc0x/dJMcailN56P/mXw8D1TY0mKgTklHJzpK80&filename=th3"
+    },
+    {
+      "title": "미친 빌런이 정신을 되찾음",
+      "url": "https://page.kakao.com/content/70776768",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=kEFB1/dJMcadSakAd/4WkMT16egolqfCmDlc8p4k&filename=th3"
     }
   ],
   "ridi": [
@@ -155,7 +155,7 @@
       "cover": "https://img.ridicdn.net/cover/4928004518/xxlarge"
     }
   ],
-  "updated_at": "2026-12-30T03:39:18+09:00",
+  "updated_at": "2026-12-30T09:15:55+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
