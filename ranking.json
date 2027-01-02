@@ -68,24 +68,9 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=SOvFC/dJMcaaUVxKE/TFaVuMuu4rut6IJw9C7UxK&filename=th3"
     },
     {
-      "title": "템빨",
-      "url": "https://page.kakao.com/content/54727849",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=cBI3Z/dJMcadkwNd7/kI6DbChOK4EYUp5wqq6nw1&filename=th3"
-    },
-    {
       "title": "남편을 내 편으로 만드는 방법",
       "url": "https://page.kakao.com/content/57854767",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=ik6AD/dJMcajx0ZAQ/j0WnOIyKV3yhrZ2pdZsirK&filename=th3"
-    },
-    {
-      "title": "나 혼자만 레벨업",
-      "url": "https://page.kakao.com/content/50866481",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=Cf0LJ/hynaH4y8E5/l5Qk7VWfAsyYkE8yKmRFdk&filename=th3"
-    },
-    {
-      "title": "픽 미 업!",
-      "url": "https://page.kakao.com/content/60914825",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=0hJkI/dJMcabz3Qsy/GFxO81g5QkTAstvNtfSEr1&filename=th3"
     },
     {
       "title": "황자의 보모, 특기는 암살입니다",
@@ -93,14 +78,29 @@
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=b0cc0x/dJMcailN56P/mXw8D1TY0mKgTklHJzpK80&filename=th3"
     },
     {
-      "title": "육아물 엄마는 꼭 죽어야 하나요?",
-      "url": "https://page.kakao.com/content/65713486",
-      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=kBnLC/dJMcaaBiGvT/9vD5TSc6Xctyw1KYuLlOuK&filename=th3"
+      "title": "템빨",
+      "url": "https://page.kakao.com/content/54727849",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=cBI3Z/dJMcadkwNd7/kI6DbChOK4EYUp5wqq6nw1&filename=th3"
     },
     {
       "title": "로그인 무림",
       "url": "https://page.kakao.com/content/54872059",
       "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=yUsmT/dJMcaauwh9d/qWF1sn1O9TeMlLXQ5lZ9k0&filename=th3"
+    },
+    {
+      "title": "육아물 엄마는 꼭 죽어야 하나요?",
+      "url": "https://page.kakao.com/content/65713486",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=kBnLC/dJMcaaBiGvT/9vD5TSc6Xctyw1KYuLlOuK&filename=th3"
+    },
+    {
+      "title": "창귀무쌍",
+      "url": "https://page.kakao.com/content/67671194",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=bDnh9V/dJMcaa9dL6b/CPbkAvorbh2dy8VaMx89ek&filename=th3"
+    },
+    {
+      "title": "픽 미 업!",
+      "url": "https://page.kakao.com/content/60914825",
+      "cover": "https://page-images.kakaoentcdn.com/download/resource?kid=0hJkI/dJMcabz3Qsy/GFxO81g5QkTAstvNtfSEr1&filename=th3"
     }
   ],
   "ridi": [
@@ -155,7 +155,7 @@
       "cover": "https://img.ridicdn.net/cover/4928004518/xxlarge"
     }
   ],
-  "updated_at": "2027-01-02T07:37:03+09:00",
+  "updated_at": "2027-01-02T12:12:25+09:00",
   "lezhin": [
     {
       "title": "브리아노의 연구소",
